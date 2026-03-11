@@ -27,6 +27,18 @@ export default function RootLayout() {
           headerBackVisible: false,
         }}
       />
+      <Stack.Screen
+        name="contactos"
+        options={{
+          title: "Mis Contactos",
+        }}
+      />
+      <Stack.Screen
+        name="detalle-contacto"
+        options={{
+          title: "Detalle del Contacto",
+        }}
+      />
     </Stack>
   );
 }

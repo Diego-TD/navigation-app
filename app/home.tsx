@@ -34,8 +34,11 @@ export default function HomeScreen() {
           pantalla de login usando el botón de retroceso.
         </Text>
       </View>
-      <TouchableOpacity style={styles.botonSecundario}>
-        <Text style={styles.textoBotonSecundario}>Ver Contactos (Tarea)</Text>
+      <TouchableOpacity
+        style={styles.botonSecundario}
+        onPress={() => router.push("/contactos")}
+      >
+        <Text style={styles.textoBotonSecundario}>📋 Ver Contactos</Text>
       </TouchableOpacity>
       <TouchableOpacity style={styles.botonSalir} onPress={cerrarSesion}>
         <Text style={styles.textoBotonSalir}> Cerrar Sesión</Text>
